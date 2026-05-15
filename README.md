@@ -53,4 +53,4 @@ Potential extensions to this project include:[1]
 - Exploring predictive models for demand and dynamic pricing.
 - Adding more time periods or additional airlines for comparative analysis.
 
-[1](https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/123754912/d3cd8fb3-6253-4a43-bccf-1c8cf07315e5/Airline-Analysis-Report.docx)
+
